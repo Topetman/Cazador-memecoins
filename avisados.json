@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-11-30 20:55:04 CET",
+  "actualizado": "2026-12-01 00:47:44 CET",
   "origen_semilla": "vigia_pumpfun.json avisados (Joe)",
-  "n": 208,
+  "n": 210,
   "avisados": [
     {
       "ca": "12iJTEQUC7HQGLhonRurJmCeJZsLepFhDzehZqCppump",
@@ -1555,6 +1555,22 @@
       "color": "🟠",
       "origen": "scan_tg",
       "mcap": 48370.0
+    },
+    {
+      "ca": "5MbGDHqwPSPTH6ff5tS2XFC5U8gPvtfkntfHdoQipump",
+      "symbol": "Moneymax",
+      "hora": "2026-12-01 00:47:43 CET",
+      "color": "🟠",
+      "origen": "scan_tg",
+      "mcap": 133506.0
+    },
+    {
+      "ca": "BKmUaEhXefP3YQHUJDxtHHqdAHYjo3TNRRaS9MhSpump",
+      "symbol": "nothingburger",
+      "hora": "2026-12-01 00:47:44 CET",
+      "color": "🟠",
+      "origen": "scan_tg",
+      "mcap": 32580.0
     }
   ]
 }
