@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-19 00:27:20 CET",
+  "actualizado": "2026-12-20 01:11:03 CET",
   "origen_semilla": "vigia_pumpfun.json avisados (Joe)",
-  "n": 219,
+  "n": 220,
   "avisados": [
     {
       "ca": "12iJTEQUC7HQGLhonRurJmCeJZsLepFhDzehZqCppump",
@@ -1643,6 +1643,14 @@
       "color": "🟠",
       "origen": "scan_tg",
       "mcap": 338808.0
+    },
+    {
+      "ca": "C2mJP1L1TAgnEHBo1DJMfpEou6KXyyqMc5KqwwCBpump",
+      "symbol": "SINU",
+      "hora": "2026-12-20 01:11:03 CET",
+      "color": "🟠",
+      "origen": "scan_tg",
+      "mcap": 39913.0
     }
   ]
 }
